@@ -113,7 +113,7 @@ nav {
 main {
   flex-grow: 1;
   display: flex;
-  flex-direction: column;       /* Add this to stack children vertically */
+  flex-direction: column;       /* stack children vertically */
   justify-content: center;
   align-items: center;
   padding: 2rem 1rem;
@@ -147,7 +147,6 @@ main {
   margin: 0 auto;
   position: relative;
 }
-
 
 /* Left image section with watch and phone images */
 .image-section {
